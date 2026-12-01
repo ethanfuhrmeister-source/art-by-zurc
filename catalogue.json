@@ -1135,7 +1135,7 @@
       "price": "$70",
       "size": "W: 5\"  H:9\"",
       "notes": "Tall white speckled vase with an angled rim.",
-      "sold": false,
+      "sold": true,
       "description": "Tall vase in speckled white glaze with an angled, sweeping rim and soft throwing lines.",
       "keywords": [
         "vase",
